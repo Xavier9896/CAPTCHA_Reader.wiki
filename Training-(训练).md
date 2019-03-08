@@ -3,14 +3,14 @@
 >如果需要训练自己的字典，推荐使用 git 拉取的方式，而非使用 composer 引入
 
 1. 使用 git 将源文件拉取
-    ```
-        git clone https://github.com/Kuri-su/CAPTCHA_Reader.git
-    ```
+```
+    git clone https://github.com/Kuri-su/CAPTCHA_Reader.git
+```
 2. 使用Composer生成ClassMap
-    ```
+```
     composer update
     # 如果此处运行成功，会在输出 Success 的信息，并 CAPTCHA_Reader 目录下生成一个 verdor 文件夹
-    ```
+```
 3. 修改配置文件 因为训练过程中分为 训练 和 测试 过程，所以需要配置 `Config/app.php` 和 `Config/training.php` 两个文件
 
     此前，假设你已经写好了四个步骤的类。
