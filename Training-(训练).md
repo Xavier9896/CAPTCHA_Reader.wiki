@@ -42,7 +42,7 @@
         ],
     ],
     ```
-    并指定样本的位置，在 studySampleGroup 和 testSampleGroup 数组中添加我们的样本集位置，键名请保持和方案名一致
+    并指定样本的位置，在 `studySampleGroup` 和 `testSampleGroup` 数组中添加我们的样本集位置，键名请保持和方案名一致
     ```php
     <?php
         'studySampleGroup' => [
@@ -55,7 +55,7 @@
             'example'   => __DIR__ . '/../../sample/TestSamples/example/0/',
         ],
     ```
-    然后在 Config/app.php 中的 componentGroup 数组中添加一个元素
+    然后在 `Config/app.php` 中的 `componentGroup` 数组中添加一个元素
     ```php
     <?php
     'componentGroup' => [
@@ -74,7 +74,7 @@
         ],
     ],
     ```
-    并修改 Config/app.php 中的 useGroup，使用这个 example 方案
+    并修改 `Config/app.php` 中的 `useGroup`，使用这个 `example` 方案
     ```php
     <?php
     'useGroup' => 'example',
