@@ -2,15 +2,15 @@
 
 # 在使用 Composer 的项目中使用这个包
 1. Composer 引入 kurisu/captcha_reader
-```
-composer require kurisu/captcha_reader
-```
-2. 对` Config/app.php `文件进行配置 将` useGroup `对应的值改成你需要的方案对应的方案名,这里的方案名和 componentGroup 中的各个值一一对应（注意不要打错方案名，否则会无法加载到相应的方案类），目前支持的是以下四种方案以及对应的方案名：
+    ```
+    composer require kurisu/captcha_reader
+    ```
+2. 对 `Config/app.php` 文件进行配置 将 `useGroup` 对应的值改成你需要的方案对应的方案名,这里的方案名和 componentGroup 中的各个值一一对应（注意不要打错方案名，否则会无法加载到相应的方案类），目前支持的是以下四种方案以及对应的方案名：
 
-    * 正方教务系统验证码 => ZhengFangNormal
-    * 青果教务系统验证码 => QinGuoNormal
-    * neea.edu.cn验证码 => NeeaNormal
-    * 天翼校园网登录验证码 => TianYiNormal
+    * `正方教务系统验证码` => `ZhengFangNormal`
+    * `青果教务系统验证码` => `QinGuoNormal`
+    * `neea.edu.cn验证码` => `NeeaNormal`
+    * `天翼校园网登录验证码` => `TianYiNormal`
 3. 在某个类中使用 (只是举个例子)
 ```
 <?php
@@ -42,7 +42,9 @@ composer require kurisu/captcha_reader
 **需要安装Composer**
 
 1. 使用 git 将源文件拉取
-    `git clone https://github.com/Kuri-su/CAPTCHA_Reader.git`
+    ```
+    git clone https://github.com/Kuri-su/CAPTCHA_Reader.git
+    ```
 2. 使用Composer生成ClassMap
     ```
     composer update
