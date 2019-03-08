@@ -2,7 +2,7 @@
 
 # 在使用 Composer 的项目中使用这个包
 1. Composer 引入 kurisu/captcha_reader
-    composer require kurisu/captcha_reader
+    `composer require kurisu/captcha_reader`
 2. 对 Config/app.php 文件进行配置 将 useGroup 对应的值改成你需要的方案对应的方案名,这里的方案名和 componentGroup 中的各个值一一对应（注意不要打错方案名，否则会无法加载到相应的方案类），目前支持的是以下四种方案以及对应的方案名：
 
     * 正方教务系统验证码 => ZhengFangNormal
