@@ -1,0 +1,26 @@
+wiki结构
+
+* Get started (detail)
+    * Local (加载本地验证码)
+    * Online (下载和加载网络上的验证码)
+    * Training (训练)
+* FAQ
+* 文件结构和类结构
+* 配置文件介绍
+* 按步骤介绍各个类
+    * 获取文件
+    * 预处理（降噪）
+        - 正方
+        - 青果
+        - neea
+        - tianyi
+    * 切割
+        - 正方
+        - 青果
+        - neea
+        - tianyi
+    * 识别
+        - 正方
+        - 青果
+        - neea
+        - tianyi
