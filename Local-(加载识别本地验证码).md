@@ -12,32 +12,32 @@
     * `neea.edu.cn验证码` => `NeeaNormal`
     * `天翼校园网登录验证码` => `TianYiNormal`
 3. 在某个类中使用 (只是举个例子)
-```
-<?php
-    namespace App\Http\Controllers;
-
-    use CAPTCHAReader\src\App\IndexController;
-
-    class IdentifyController extends Controller
-    {
-
-        /**
-        * read CAPTCHA
-        *
-        * @return string
-        */
-        public function identify()
+    ```php
+    <?php
+        namespace App\Http\Controllers;
+    
+        use CAPTCHAReader\src\App\IndexController;
+    
+        class IdentifyController extends Controller
         {
-            $indexController = new IndexController();
-
-            $results = $indexController->entrance(__DIR__ . '/../../sample/20003.png', 'local');
-
-            //支持直接传参数指定使用的方式
-            //$results = $indexController->entrance(__DIR__ . '/../../sample/20003.png', 'local','ZhengFangNormal');
-            return results;
+    
+            /**
+            * read CAPTCHA
+            *
+            * @return string
+            */
+            public function identify()
+            {
+                $indexController = new IndexController();
+    
+                $results = $indexController->entrance(__DIR__ . '/../../sample/20003.png', 'local');
+    
+                //支持直接传参数指定使用的方式
+                //$results = $indexController->entrance(__DIR__ . '/../../sample/20003.png', 'local','ZhengFangNormal');
+                return results;
+            }
         }
-    }
-```
+    ```
 # 在未使用 Composer 的项目中使用这个包
 **需要安装Composer**
 
@@ -51,19 +51,19 @@
     # 如果此处运行成功，会在输出 Success 的信息，并 CAPTCHA_Reader 目录下生成一个 verdor 文件夹
     ```
 3. 在脚本中使用
-```
-<?php
-    //!! 这里的 autoload.php 路径需要自己配置
-    require_once(__DIR__ . '/../../vendor/autoload.php');
-
-    use CAPTCHAReader\src\App\IndexController;
-
-    $indexController = new IndexController();
-    $results = $indexController->entrance(__DIR__ . '/../../sample/20003.png', 'local');
-
-    //支持直接传参数指定使用的方式
-    //$results = $indexController->entrance(__DIR__ . '/../../sample/20003.png', 'local','ZhengFangNormal');
-
-    dump($results);
-```
+    ```php
+    <?php
+        //!! 这里的 autoload.php 路径需要自己配置
+        require_once(__DIR__ . '/../../vendor/autoload.php');
+    
+        use CAPTCHAReader\src\App\IndexController;
+    
+        $indexController = new IndexController();
+        $results = $indexController->entrance(__DIR__ . '/../../sample/20003.png', 'local');
+    
+        //支持直接传参数指定使用的方式
+        //$results = $indexController->entrance(__DIR__ . '/../../sample/20003.png', 'local','ZhengFangNormal');
+    
+        dump($results);
+    ```
 至此，你便成功的开始使用 kurisu/captcha_reader 进行验证码的识别
